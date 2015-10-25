@@ -1,0 +1,3 @@
+Welcome to the Massive wiki!
+
+Well, I have no idea how to write a proper wiki, and it's a bit late now, so I'll go to bed now and maybe write something meaningful here later. The only bit of useful information that I can add is that I'm currently working on Massive.Mathematics to implement a BigNum library, so all the other projects are just ideas that I had to "write" down somehow. They're there for later, unless someone wants to begin on whatever they'd like to. 
